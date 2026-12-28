@@ -1,0 +1,94 @@
+{
+ "rounds": 41356,
+ "looked_at": 28188,
+ "kinds": {
+  "setup": {
+   "pull": 9.4,
+   "learned_from": 2566,
+   "tested_on": 1355,
+   "looked_like": 0.661,
+   "said": 0.517,
+   "came": 0.539,
+   "came_low": 0.522,
+   "came_high": 0.556,
+   "league": 0.191
+  },
+  "lineup": {
+   "pull": 16.2,
+   "learned_from": 3244,
+   "tested_on": 1495,
+   "looked_like": 0.464,
+   "said": 0.307,
+   "came": 0.309,
+   "came_low": 0.297,
+   "came_high": 0.322,
+   "league": 0.116
+  },
+  "post": {
+   "pull": 16.2,
+   "learned_from": 4949,
+   "tested_on": 2130,
+   "looked_like": 0.616,
+   "said": 0.457,
+   "came": 0.447,
+   "came_low": 0.437,
+   "came_high": 0.459,
+   "league": 0.282
+  },
+  "place": {
+   "pull": 31.5,
+   "learned_from": 5247,
+   "tested_on": 2367,
+   "looked_like": 0.674,
+   "said": 0.49,
+   "came": 0.482,
+   "came_low": 0.473,
+   "came_high": 0.491,
+   "league": 0.382
+  },
+  "empty": {
+   "pull": 33.5,
+   "learned_from": 2564,
+   "tested_on": 1305,
+   "looked_like": 0.911,
+   "said": 0.735,
+   "came": 0.735,
+   "came_low": 0.725,
+   "came_high": 0.745,
+   "league": 0.648
+  },
+  "operator": {
+   "pull": 99.4,
+   "learned_from": 139,
+   "tested_on": 99,
+   "looked_like": 0.498,
+   "said": 0.222,
+   "came": 0.239,
+   "came_low": 0.195,
+   "came_high": 0.282,
+   "league": 0.188
+  },
+  "site": {
+   "pull": 105.6,
+   "learned_from": 286,
+   "tested_on": 147,
+   "looked_like": 0.637,
+   "said": 0.481,
+   "came": 0.476,
+   "came_low": 0.45,
+   "came_high": 0.503,
+   "league": 0.456
+  },
+  "duel": {
+   "pull": 69.2,
+   "learned_from": 172,
+   "tested_on": 123,
+   "looked_like": 0.364,
+   "said": 0.168,
+   "came": 0.154,
+   "came_low": 0.132,
+   "came_high": 0.179,
+   "league": 0.127
+  }
+ }
+}
